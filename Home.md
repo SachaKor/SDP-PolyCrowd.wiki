@@ -14,7 +14,8 @@ Event: Place/Time occurrence of an "Event" (Festival, Concert, LAN, Convention, 
 
 ## Informations
 * Name: event_name
-* Public: is_public (controlled by organizer to control visibility)
-* Date: date_start / date_end
+* Public: event_is_public (controlled by organizer to control visibility)
+* Type: event_type
+* Date: event_date_start / event_date_end
 * Map: image/map of the event, to do later
 * Schedule: csv schedule ? ICAL url ?
