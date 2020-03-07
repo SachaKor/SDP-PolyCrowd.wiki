@@ -2,6 +2,8 @@
 
 Organizer: Organizes the Event
 
+Guest : User not logged in
+
 Visitor: Visitor (Going for leisure) to an Event
 
 DSPS/DHPS: Dpt for Health, Prevention, Security
