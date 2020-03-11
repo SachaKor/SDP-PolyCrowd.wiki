@@ -22,4 +22,41 @@ Activity : A "sub-event" of a "Event (concert, talk, conference,...)
 * Type: event_type
 * Date: event_date_start / event_date_end
 * Map: image/map of the event, to do later
-* Schedule: csv schedule ? ICAL url ?
+* Schedule: csv schedule ? ICAL url ?  
+
+# Implementation Details  
+
+## Firestore Database  
+
+__events__  
+  * _event1_  
+  `name: "BigParty"`  
+  `description: "the biggest party ever"`  
+  `type: "Festival"`    
+  `isPublic: true`
+  `starts: March 19, 2020 at 19:00:00 UTC+1`  
+  `ends: March 23, 2020 at 23:59:00 UTC+1`  
+    * _activity11_    
+    `name: "BigConcert"`  
+    `description: "the biggest concert of the festival"`   
+    `startingTime: 20:00`  
+    `endingTime: 21:00`   
+    `location: (lat11, lon11)`  
+    * _activity12_    
+    `name: "SmallConcert"`  
+    `description: "the smallest concert of the festival"`   
+    `startingTime: March 20, 2020 at 20:00:00 UTC+1`  
+    `endingTime: March 20, 2020 at 22:00:00 UTC+1`   
+    `location: (lat12, lon12)`  
+    * `...`    
+  *_event2_  
+  `...`  
+
+
+  __users__  
+  * _user1_  
+  `email: sasha@wops.com`  
+  `username: "sasha"`  
+  `status: "organizer"`
+  * _user2_  
+  `...`
