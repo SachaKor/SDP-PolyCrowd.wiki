@@ -9,6 +9,7 @@ Visitor: Visitor (Going for leisure) to an Event
 DSPS/DHPS: Dpt for Health, Prevention, Security
 
 Event: Place/Time occurrence of an "Event" (Festival, Concert, LAN, Convention, ...)
+Activity : A "sub-event" of a "Event (concert, talk, conference,...)
 
 # Users
 
