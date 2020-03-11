@@ -47,9 +47,9 @@ __events__
     `description: "the smallest concert of the festival"`   
     `startingTime: March 20, 2020 at 20:00:00 UTC+1`  
     `endingTime: March 20, 2020 at 22:00:00 UTC+1`   
-    `location: (lat12, lon12)`  
-    * `...`    
-  *_event2_  
+    `location: (lat12, lon12)`    
+    * `...`      
+  * _event2_    
   `...`  
 
 
