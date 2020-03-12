@@ -36,6 +36,8 @@ __events__
   `isPublic: true`
   `starts: March 19, 2020 at 19:00:00 UTC+1`  
   `ends: March 23, 2020 at 23:59:00 UTC+1`  
+  `organizers: ["userId1", "userId2", ...]`
+  `security: ["userId3", "userId4", ...]`  
     * _activity11_    
     `name: "BigConcert"`  
     `description: "the biggest concert of the festival"`   
@@ -57,6 +59,5 @@ __events__
   * _user1_  
   `email: sasha@wops.com`  
   `username: "sasha"`  
-  `status: "organizer"`
   * _user2_  
   `...`
