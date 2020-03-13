@@ -22,7 +22,10 @@ Activity : A "sub-event" of a "Event (concert, talk, conference,...)
 * Type: event_type
 * Date: event_date_start / event_date_end
 * Map: image/map of the event, to do later
-* Schedule: csv schedule ? ICAL url ?  
+* Schedule: csv schedule ? ICAL url ? 
+
+# UI  
+
 
 # Implementation Details  
 
