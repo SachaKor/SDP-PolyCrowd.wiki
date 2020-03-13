@@ -25,7 +25,7 @@ Activity : A "sub-event" of a "Event (concert, talk, conference,...)
 * Schedule: csv schedule ? ICAL url ? 
 
 # UI  
-
+![PolyCrowd-mockup](https://github.com/SachaKor/SDP-PolyCrowd/blob/readme-update/img/ui-mockup.pdf)
 
 # Implementation Details  
 
