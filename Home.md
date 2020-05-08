@@ -14,7 +14,26 @@ Activity : A "sub-event" of a "Event (concert, talk, conference,...)
 
 # Users
 
-# Event
+# Event  
+
+# Pitch  
+
+PolyCrowd is a realtime event management application that provides advanced insights into public 
+or private events, in a meaningful way to each actor, and provides them with just the right tools to
+enhance the experience to everybody who works or visits the event.
+- If you are a Visitor and would like to attend an Event hosted on Polycrowd, you can be aware of the realtime
+position of a group of friends of your choosing! You can also read the overall crowdness of each point of
+interest in the venue, to better plan your experience! If you experience hardships, health issues, or 
+accidents, Polycrow lets you directly notify the group of Staffs and security memebers of the Event.
+- If you are an Organizer, you can create an account on Polycrowd and start creating you event in a very 
+intuitive way! Invite other staff members, upload your event's synced calendar, and publish your event's details
+and points of interests on a realtime map! You can then see a heatmap of all of your visitors during the event,
+and make the best decisions about announcements.
+- If you are a Security staff, you can also have access to all the insights an organizer has, but with 
+extra features, to enhance the overall security of the event: you can send realtime notifications to everyone
+related to security issues, make decisions about crowd control during the event by reading the heatmap, and
+rapidly locate people in need to certify the best level of security at every scale!
+
 
 ## Informations
 * Name: event_name
